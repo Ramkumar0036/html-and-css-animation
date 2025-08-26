@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<head>
+<title>CSS Animation</title>
+<style>
+body {
+margin: 0;
+padding: 0;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background: linear-gradient(to right, #74ebd5, #ACB6E5);
+font-family: Arial, sans-serif;
+}
+.box1 {
+width: 100px;
+height: 100px;
+background: red;
+position: relative;
+animation: moveBox 4s infinite alternate ease-in-out;
+}
+@keyframes moveBox {
+0% { left: 0; background: red; }
+50% { left: 200px; background: yellow; }
+100% { left: 0; background: limegreen; }
+}
+h2 {
+position: absolute;
+bottom: 20px;
+color: white;
+}
+</style>
+</head>
+<body>
+<div class="box1"></div>
+<h2> ANIMATION PAGE</h2>
+</body>
+</html>
